@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?><tv>
-<tv date="20261208084052 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/410355/20261208.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=410355&amp;date=20261208&amp;timezone=None">
+<tv date="20261208230047 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/410355/20261208.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=410355&amp;date=20261208&amp;timezone=None">
   <channel id="410355">
-    <display-name lang="Hong Kong">鳳凰衛視資訊台</display-name>
+    <display-name lang="香港">鳳凰衛視資訊台</display-name>
     <icon src="https://epg.pw/media/images/epg/2025/01/29/20250129074347363304_81" />
   </channel>
   <programme channel="410355" start="20261208000000 +0000" stop="20261208005700 +0000">
@@ -639,11 +639,11 @@
     <desc>《鳳凰早班車》: 透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊, 在早上率先向觀眾報導國際間最新發生的重大事情。</desc>
     <date>2026-12-10</date>
   </programme>
-<tv date="20261208080312 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/370177/20261208.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=370177&amp;date=20261208&amp;timezone=None" />
+<tv date="20261209003010 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/370177/20261208.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=370177&amp;date=20261208&amp;timezone=None" />
 <tv date="20261207141218 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/369244/20261207.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=369244&amp;date=20261207&amp;timezone=None" />
 <tv date="20261207141220 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/370183/20261207.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=370183&amp;date=20261207&amp;timezone=None" />
 <tv date="20261208080144 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/369248/20261208.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=369248&amp;date=20261208&amp;timezone=None" />
-<tv date="20261208084051 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/370173/20261208.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=370173&amp;date=20261208&amp;timezone=None">
+<tv date="20261209003015 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/370173/20261208.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=370173&amp;date=20261208&amp;timezone=None">
   <channel id="370173">
     <display-name lang="Taiwan">三立新聞iNEWS</display-name>
     <icon src="https://epg.pw/media/images/epg/2024/06/12/20240612110842913601_69.png" />
@@ -873,7 +873,7 @@
     <desc />
     <date>2026-12-10</date>
   </programme>
-<tv date="20261208083038 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/370172/20261208.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=370172&amp;date=20261208&amp;timezone=None">
+<tv date="20261209013515 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/370172/20261208.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=370172&amp;date=20261208&amp;timezone=None">
   <channel id="370172">
     <display-name lang="Taiwan">民視新聞台</display-name>
     <icon src="https://epg.pw/media/images/epg/2024/06/12/20240612110836326598_60.png" />
@@ -1118,12 +1118,12 @@
     <desc />
     <date>2026-12-10</date>
   </programme>
-<tv date="20261208091950 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/369324/20261208.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=369324&amp;date=20261208&amp;timezone=None" />
+<tv date="20261209003010 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/369324/20261208.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=369324&amp;date=20261208&amp;timezone=None" />
 <tv date="20261208092004 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/415097/20261208.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=415097&amp;date=20261208&amp;timezone=None" />
 <tv date="20261208092007 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/369318/20261208.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=369318&amp;date=20261208&amp;timezone=None" />
-<tv date="20261208092008 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/370171/20261208.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=370171&amp;date=20261208&amp;timezone=None">
+<tv date="20261209001436 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/370171/20261208.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=370171&amp;date=20261208&amp;timezone=None">
   <channel id="370171">
-    <display-name lang="Taiwan">華視新聞</display-name>
+    <display-name lang="台灣">華視新聞</display-name>
     <icon src="https://epg.pw/media/images/epg/2024/06/12/20240612110829650925_83.png" />
   </channel>
   <programme channel="370171" start="20261208000000 +0000" stop="20261208010000 +0000">
@@ -1353,104 +1353,14 @@
   </programme>
 <tv date="20261208092009 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/335029/20261208.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=335029&amp;date=20261208&amp;timezone=None" />
 <tv date="20261208092009 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/369749/20261208.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=369749&amp;date=20261208&amp;timezone=None" />
-<tv date="20261208092010 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/403819/20261208.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=403819&amp;date=20261208&amp;timezone=None" />
+<tv date="20261208201126 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/403819/20261208.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=403819&amp;date=20261208&amp;timezone=None" />
 <tv date="20261208092010 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/412098/20261208.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=412098&amp;date=20261208&amp;timezone=None" />
 <tv date="20261208092011 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/405729/20261208.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=405729&amp;date=20261208&amp;timezone=None" />
-<tv date="20261208073712 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/410308/20261207.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=410308&amp;date=20261207&amp;timezone=None">
+<tv date="20261208224414 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/410308/20261208.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=410308&amp;date=20261208&amp;timezone=None">
   <channel id="410308">
     <display-name lang="Hong Kong">Bloomberg Television</display-name>
     <icon src="https://epg.pw/media/images/epg/2025/01/28/20250128173252754492_70" />
   </channel>
-  <programme channel="410308" start="20261207010000 +0000" stop="20261207030000 +0000">
-    <title lang="zh">Bloomberg: The China Show</title>
-    <desc>Your definitive source for news and analysis on the world's second-biggest economy. Hosted by Yvonne Man and David Ingles.</desc>
-    <date>2026-12-07</date>
-  </programme>
-  <programme channel="410308" start="20261207030000 +0000" stop="20261207040000 +0000">
-    <title lang="zh">Insight With Haslinda Amin</title>
-    <desc>The definitive guide for global news audiences to get the complete picture on the biggest story of the day, through probing interviews and nuanced conversations.</desc>
-    <date>2026-12-07</date>
-  </programme>
-  <programme channel="410308" start="20261207040000 +0000" stop="20261207050000 +0000">
-    <title lang="zh">Bloomberg Horizons Middle East &amp; Africa</title>
-    <desc>Linking the market drivers from overnight in the US and across Asia into the region's trading day, with deep dive analysis of the top business, energy and geopolitical stories shaping decisions.</desc>
-    <date>2026-12-07</date>
-  </programme>
-  <programme channel="410308" start="20261207050000 +0000" stop="20261207060000 +0000">
-    <title lang="zh">Bloomberg Daybreak: Europe</title>
-    <desc>Live from London, we catch you up with overnight markets news from the US and Asia. Plus, we'll tell you what matters for investors in Europe, giving you insight before trading begins.</desc>
-    <date>2026-12-07</date>
-  </programme>
-  <programme channel="410308" start="20261207060000 +0000" stop="20261207080000 +0000">
-    <title lang="zh">Bloomberg: The Opening Trade</title>
-    <desc>Everything you need to know as markets open across Europe. We break down today's biggest stories and speak to guests with skin in the game.</desc>
-    <date>2026-12-07</date>
-  </programme>
-  <programme channel="410308" start="20261207080000 +0000" stop="20261207090000 +0000">
-    <title lang="zh">The Pulse With Francine Lacqua</title>
-    <desc>Conversations with high profile guests in the beating heart of global business, finance and politics. We go wherever the story is, bringing you exclusive interviews and market-moving scoops.</desc>
-    <date>2026-12-07</date>
-  </programme>
-  <programme channel="410308" start="20261207090000 +0000" stop="20261207100000 +0000">
-    <title lang="zh">Bloomberg Brief</title>
-    <desc>Delivering the market news, data and analysis you need to set your agenda.</desc>
-    <date>2026-12-07</date>
-  </programme>
-  <programme channel="410308" start="20261207100000 +0000" stop="20261207130000 +0000">
-    <title lang="zh">Bloomberg Surveillance</title>
-    <desc>Daily conversations with leaders and decision makers from Wall Street to Washington and beyond. Hosted by Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern.</desc>
-    <date>2026-12-07</date>
-  </programme>
-  <programme channel="410308" start="20261207130000 +0000" stop="20261207150000 +0000">
-    <title lang="zh">Bloomberg Open Interest</title>
-    <desc>Bloomberg Open Interest with Matt Miller and Dani Burger - delivers the market-moving news you need to know to get a jump start on the US trading day.</desc>
-    <date>2026-12-07</date>
-  </programme>
-  <programme channel="410308" start="20261207150000 +0000" stop="20261207160000 +0000">
-    <title lang="zh">Bloomberg Tech</title>
-    <desc>The only daily live technology program with a focus on breaking news, market-moving reporting and analysis of global technology companies and stories.</desc>
-    <date>2026-12-07</date>
-  </programme>
-  <programme channel="410308" start="20261207160000 +0000" stop="20261207170000 +0000">
-    <title lang="zh">Bloomberg Etf Iq</title>
-    <desc>Focusing on the opportunities, risks and current trends tied to the trillions of dollars in the global exchange traded funds industry. Hosted by Scarlet Fu, Katie Greifeld and Eric Balchunas.</desc>
-    <date>2026-12-07</date>
-  </programme>
-  <programme channel="410308" start="20261207170000 +0000" stop="20261207180000 +0000">
-    <title lang="zh">Bloomberg: Balance Of Power</title>
-    <desc>Bloomberg Balance of Power focuses on politics and policies on Capitol Hill, in President Trump's administration, the federal agencies and the courts.</desc>
-    <date>2026-12-07</date>
-  </programme>
-  <programme channel="410308" start="20261207180000 +0000" stop="20261207190000 +0000">
-    <title lang="zh">Bloomberg Businessweek Daily</title>
-    <desc>Carol Massar and Tim Stenovec bring you reporting from the magazine that helps global leaders stay ahead, plus insight on the people, companies and trends shaping today's complex economy.</desc>
-    <date>2026-12-07</date>
-  </programme>
-  <programme channel="410308" start="20261207190000 +0000" stop="20261207210000 +0000">
-    <title lang="zh">Bloomberg The Close</title>
-    <desc>Romaine Bostick and Katie Greifeld break down the day's top market-moving stories and trading action around the closing bell.</desc>
-    <date>2026-12-07</date>
-  </programme>
-  <programme channel="410308" start="20261207210000 +0000" stop="20261207220000 +0000">
-    <title lang="zh">Bloomberg: Balance Of Power</title>
-    <desc>Bloomberg Balance of Power focuses on politics and policies on Capitol Hill, in President Trump's administration, the federal agencies and the courts.</desc>
-    <date>2026-12-07</date>
-  </programme>
-  <programme channel="410308" start="20261207220000 +0000" stop="20261207223000 +0000">
-    <title lang="zh">Leaders With Francine Lacqua: The Podcast</title>
-    <desc>Francine Lacqua speaks to chief executives and other industry leaders about what drives them and how they navigate and shape their companies amid significant change.</desc>
-    <date>2026-12-07</date>
-  </programme>
-  <programme channel="410308" start="20261207223000 +0000" stop="20261207230000 +0000">
-    <title lang="zh">Leaders With Francine Lacqua: The Podcast</title>
-    <desc>Francine Lacqua speaks to chief executives and other industry leaders about what drives them and how they navigate and shape their companies amid significant change.</desc>
-    <date>2026-12-07</date>
-  </programme>
-  <programme channel="410308" start="20261207230000 +0000" stop="20261208000000 +0000">
-    <title lang="zh">Bloomberg The Asia Trade</title>
-    <desc>Live from Tokyo and Sydney with Shery Ahn and Haidi Stroud-Watts, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping markets.</desc>
-    <date>2026-12-07</date>
-  </programme>
   <programme channel="410308" start="20261208010000 +0000" stop="20261208030000 +0000">
     <title lang="zh">Bloomberg: The China Show</title>
     <desc>Your definitive source for news and analysis on the world's second-biggest economy. Hosted by Yvonne Man and David Ingles.</desc>
@@ -1541,5 +1451,90 @@
     <desc>Live from Tokyo and Sydney with Shery Ahn and Haidi Stroud-Watts, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping markets.</desc>
     <date>2026-12-08</date>
   </programme>
-<!-- generated at 2026-12-08 01:20:11 UTC -->
+  <programme channel="410308" start="20261209010000 +0000" stop="20261209030000 +0000">
+    <title lang="zh">Bloomberg: The China Show</title>
+    <desc>Your definitive source for news and analysis on the world's second-biggest economy. Hosted by Yvonne Man and David Ingles.</desc>
+    <date>2026-12-09</date>
+  </programme>
+  <programme channel="410308" start="20261209030000 +0000" stop="20261209040000 +0000">
+    <title lang="zh">Insight With Haslinda Amin</title>
+    <desc>The definitive guide for global news audiences to get the complete picture on the biggest story of the day, through probing interviews and nuanced conversations.</desc>
+    <date>2026-12-09</date>
+  </programme>
+  <programme channel="410308" start="20261209040000 +0000" stop="20261209050000 +0000">
+    <title lang="zh">Bloomberg Horizons Middle East &amp; Africa</title>
+    <desc>Linking the market drivers from overnight in the US and across Asia into the region's trading day, with deep dive analysis of the top business, energy and geopolitical stories shaping decisions.</desc>
+    <date>2026-12-09</date>
+  </programme>
+  <programme channel="410308" start="20261209050000 +0000" stop="20261209060000 +0000">
+    <title lang="zh">Bloomberg Daybreak: Europe</title>
+    <desc>Live from London, we catch you up with overnight markets news from the US and Asia. Plus, we'll tell you what matters for investors in Europe, giving you insight before trading begins.</desc>
+    <date>2026-12-09</date>
+  </programme>
+  <programme channel="410308" start="20261209060000 +0000" stop="20261209080000 +0000">
+    <title lang="zh">Bloomberg: The Opening Trade</title>
+    <desc>Everything you need to know as markets open across Europe. We break down today's biggest stories and speak to guests with skin in the game.</desc>
+    <date>2026-12-09</date>
+  </programme>
+  <programme channel="410308" start="20261209080000 +0000" stop="20261209090000 +0000">
+    <title lang="zh">The Pulse With Francine Lacqua</title>
+    <desc>Conversations with high profile guests in the beating heart of global business, finance and politics. We go wherever the story is, bringing you exclusive interviews and market-moving scoops.</desc>
+    <date>2026-12-09</date>
+  </programme>
+  <programme channel="410308" start="20261209090000 +0000" stop="20261209100000 +0000">
+    <title lang="zh">Bloomberg Brief</title>
+    <desc>Delivering the market news, data and analysis you need to set your agenda.</desc>
+    <date>2026-12-09</date>
+  </programme>
+  <programme channel="410308" start="20261209100000 +0000" stop="20261209130000 +0000">
+    <title lang="zh">Bloomberg Surveillance</title>
+    <desc>Daily conversations with leaders and decision makers from Wall Street to Washington and beyond. Hosted by Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern.</desc>
+    <date>2026-12-09</date>
+  </programme>
+  <programme channel="410308" start="20261209130000 +0000" stop="20261209150000 +0000">
+    <title lang="zh">Bloomberg Open Interest</title>
+    <desc>Bloomberg Open Interest with Matt Miller and Dani Burger - delivers the market-moving news you need to know to get a jump start on the US trading day.</desc>
+    <date>2026-12-09</date>
+  </programme>
+  <programme channel="410308" start="20261209150000 +0000" stop="20261209160000 +0000">
+    <title lang="zh">Bloomberg Tech</title>
+    <desc>The only daily live technology program with a focus on breaking news, market-moving reporting and analysis of global technology companies and stories.</desc>
+    <date>2026-12-09</date>
+  </programme>
+  <programme channel="410308" start="20261209160000 +0000" stop="20261209170000 +0000">
+    <title lang="zh">Bloomberg Tech</title>
+    <desc>The only daily live technology program with a focus on breaking news, market-moving reporting and analysis of global technology companies and stories.</desc>
+    <date>2026-12-09</date>
+  </programme>
+  <programme channel="410308" start="20261209170000 +0000" stop="20261209180000 +0000">
+    <title lang="zh">Bloomberg Deals</title>
+    <desc>A weekly program that delivers high-impact, editorially driven coverage of the most important corporate transactions shaping the global market.</desc>
+    <date>2026-12-09</date>
+  </programme>
+  <programme channel="410308" start="20261209180000 +0000" stop="20261209183000 +0000">
+    <title lang="zh">Bloomberg: Balance Of Power</title>
+    <desc>Bloomberg Balance of Power focuses on politics and policies on Capitol Hill, in President Trump's administration, the federal agencies and the courts.</desc>
+    <date>2026-12-09</date>
+  </programme>
+  <programme channel="410308" start="20261209183000 +0000" stop="20261209203000 +0000">
+    <title lang="zh">Bloomberg Surveillance: The Fed Decides</title>
+    <desc>The Fed delivers its latest rate decision. Tom Keene, Jonathan Ferro, Lisa Abramowicz and Michael McKee discuss the market implications with some of the biggest names from Wall Street.</desc>
+    <date>2026-12-09</date>
+  </programme>
+  <programme channel="410308" start="20261209203000 +0000" stop="20261209220000 +0000">
+    <title lang="zh">Bloomberg The Close</title>
+    <desc>Romaine Bostick and Katie Greifeld break down the day's top market-moving stories and trading action around the closing bell.</desc>
+    <date>2026-12-09</date>
+  </programme>
+  <programme channel="410308" start="20261209220000 +0000" stop="20261209230000 +0000">
+    <title lang="zh">Bloomberg: Balance Of Power</title>
+    <desc>Bloomberg Balance of Power focuses on politics and policies on Capitol Hill, in President Trump's administration, the federal agencies and the courts.</desc>
+    <date>2026-12-09</date>
+  </programme>
+  <programme channel="410308" start="20261209230000 +0000" stop="20261210000000 +0000">
+    <title lang="zh">Bloomberg The Asia Trade</title>
+    <desc>Live from Tokyo and Sydney with Haidi Stroud-Watts, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping markets.</desc>
+    <date>2026-12-09</date>
+  </programme>
+<!-- generated at 2026-12-08 18:03:20 UTC -->
 </tv>
