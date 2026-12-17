@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?><tv>
-<tv date="20261216225815 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/410355/20261216.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=410355&amp;date=20261216&amp;timezone=None">
+<tv date="20261217063921 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/410355/20261216.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=410355&amp;date=20261216&amp;timezone=None">
   <channel id="410355">
-    <display-name lang="香港">鳳凰衛視資訊台</display-name>
+    <display-name lang="Hong Kong">鳳凰衛視資訊台</display-name>
     <icon src="https://epg.pw/media/images/epg/2025/01/29/20250129074347363304_81" />
   </channel>
   <programme channel="410355" start="20261216000000 +0000" stop="20261216005700 +0000">
@@ -639,11 +639,11 @@
     <desc>《鳳凰早班車》: 透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊, 在早上率先向觀眾報導國際間最新發生的重大事情。</desc>
     <date>2026-12-18</date>
   </programme>
-<tv date="20261216104242 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/370177/20261216.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=370177&amp;date=20261216&amp;timezone=None" />
-<tv date="20261217004459 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/369244/20261216.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=369244&amp;date=20261216&amp;timezone=None" />
+<tv date="20261217004637 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/370177/20261216.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=370177&amp;date=20261216&amp;timezone=None" />
+<tv date="20261217040410 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/369244/20261216.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=369244&amp;date=20261216&amp;timezone=None" />
 <tv date="20261217004547 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/370183/20261216.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=370183&amp;date=20261216&amp;timezone=None" />
-<tv date="20261217004607 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/369248/20261216.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=369248&amp;date=20261216&amp;timezone=None" />
-<tv date="20261217004616 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/370173/20261216.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=370173&amp;date=20261216&amp;timezone=None">
+<tv date="20261217040408 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/369248/20261216.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=369248&amp;date=20261216&amp;timezone=None" />
+<tv date="20261217063908 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/370173/20261216.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=370173&amp;date=20261216&amp;timezone=None">
   <channel id="370173">
     <display-name lang="Taiwan">三立新聞iNEWS</display-name>
     <icon src="https://epg.pw/media/images/epg/2024/06/12/20240612110842913601_69.png" />
@@ -873,7 +873,7 @@
     <desc />
     <date>2026-12-18</date>
   </programme>
-<tv date="20261217004620 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/370172/20261216.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=370172&amp;date=20261216&amp;timezone=None">
+<tv date="20261217064107 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/370172/20261216.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=370172&amp;date=20261216&amp;timezone=None">
   <channel id="370172">
     <display-name lang="Taiwan">民視新聞台</display-name>
     <icon src="https://epg.pw/media/images/epg/2024/06/12/20240612110836326598_60.png" />
@@ -1346,7 +1346,7 @@
 <tv date="20261217004628 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/403819/20261216.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=403819&amp;date=20261216&amp;timezone=None" />
 <tv date="20261217004629 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/412098/20261216.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=412098&amp;date=20261216&amp;timezone=None" />
 <tv date="20261217004629 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/405729/20261216.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=405729&amp;date=20261216&amp;timezone=None" />
-<tv date="20261217000317 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/410308/20261216.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=410308&amp;date=20261216&amp;timezone=None">
+<tv date="20261217063305 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/410308/20261216.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=410308&amp;date=20261216&amp;timezone=None">
   <channel id="410308">
     <display-name lang="Hong Kong">Bloomberg Television</display-name>
     <icon src="https://epg.pw/media/images/epg/2025/01/28/20250128173252754492_70" />
@@ -1526,5 +1526,5 @@
     <desc>Live from Tokyo and Sydney with Haidi Stroud-Watts, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping markets.</desc>
     <date>2026-12-17</date>
   </programme>
-<!-- generated at 2026-12-16 16:46:30 UTC -->
+<!-- generated at 2026-12-17 00:04:53 UTC -->
 </tv>
