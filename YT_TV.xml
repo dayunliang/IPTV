@@ -1,324 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?><tv>
-<tv date="20261231062001 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/410355/20261230.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=410355&amp;date=20261230&amp;timezone=None">
+<tv date="20261231120224 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/410355/20261231.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=410355&amp;date=20261231&amp;timezone=None">
   <channel id="410355">
     <display-name lang="Hong Kong">鳳凰衛視資訊台</display-name>
     <icon src="https://epg.pw/media/images/epg/2025/01/29/20250129074347363304_81" />
   </channel>
-  <programme channel="410355" start="20261230000000 +0000" stop="20261230005700 +0000">
-    <title lang="zh">鳳凰早班車</title>
-    <desc>《鳳凰早班車》: 透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊, 在早上率先向觀眾報導國際間最新發生的重大事情。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230005700 +0000" stop="20261230010000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230010000 +0000" stop="20261230012700 +0000">
-    <title lang="zh">鳳凰正點播報 0900</title>
-    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230012700 +0000" stop="20261230013000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230013000 +0000" stop="20261230020000 +0000">
-    <title lang="zh">金石財經</title>
-    <desc>《金石財經》精確對準匯股走勢, 鎖定最新金融行情, 結算每日熱門財經話題, 即日即時評論各項消息。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230020000 +0000" stop="20261230025700 +0000">
-    <title lang="zh">鳳凰正點播報 1000</title>
-    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230025700 +0000" stop="20261230030000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230030000 +0000" stop="20261230032700 +0000">
-    <title lang="zh">鳳凰正點播報 1100</title>
-    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230032700 +0000" stop="20261230033000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230033000 +0000" stop="20261230040000 +0000">
-    <title lang="zh">總編輯時間</title>
-    <desc>《總編輯時間》: 鳳凰總編輯重點編選和剖析一天最值得注意的頭條新聞, 解構事情的來龍去脈, 讓觀眾以評論員的眼光看世界, 深度瞭解重點事項。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230040000 +0000" stop="20261230045500 +0000">
-    <title lang="zh">鳳凰午間專列</title>
-    <desc>《鳳凰午間專列》: 鳳凰中午的強檔新聞節目, 採取泛中華的報道態度, 關注中國內地的新聞, 也關注香港、台灣以及國際的新聞, 視野更廣闊, 話語空間亦突顯其獨特之處。節目簡潔、實事求事、快人一步, 將新聞帶給正在享用午餐的您, 讓您在休息時段毋須讀報而能輕鬆地接收全球最新出爐的新聞資訊。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230045500 +0000" stop="20261230050000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230050000 +0000" stop="20261230052700 +0000">
-    <title lang="zh">鳳凰正點播報 1300</title>
-    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230052700 +0000" stop="20261230053000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230053000 +0000" stop="20261230060000 +0000">
-    <title lang="zh">金石財經</title>
-    <desc>《金石財經》精確對準匯股走勢, 鎖定最新金融行情, 結算每日熱門財經話題, 即日即時評論各項消息。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230060000 +0000" stop="20261230062700 +0000">
-    <title lang="zh">鳳凰正點播報 1400</title>
-    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230062700 +0000" stop="20261230063000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230063000 +0000" stop="20261230070000 +0000">
-    <title lang="zh">總編輯時間</title>
-    <desc>《總編輯時間》: 鳳凰總編輯重點編選和剖析一天最值得注意的頭條新聞, 解構事情的來龍去脈, 讓觀眾以評論員的眼光看世界, 深度瞭解重點事項。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230070000 +0000" stop="20261230075700 +0000">
-    <title lang="zh">鳳凰正點播報 1500</title>
-    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230075700 +0000" stop="20261230080000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230080000 +0000" stop="20261230085700 +0000">
-    <title lang="zh">鳳凰正點播報 1600</title>
-    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230085700 +0000" stop="20261230090000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230090000 +0000" stop="20261230092700 +0000">
-    <title lang="zh">鳳凰正點播報 1700</title>
-    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230092700 +0000" stop="20261230093000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230093000 +0000" stop="20261230100000 +0000">
-    <title lang="zh">金石財經</title>
-    <desc>《金石財經》精確對準匯股走勢, 鎖定最新金融行情, 結算每日熱門財經話題, 即日即時評論各項消息。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230100000 +0000" stop="20261230102700 +0000">
-    <title lang="zh">鳳凰焦點新聞 1800</title>
-    <desc>《鳳凰焦點新聞》: 聚焦重大時政議題, 重大社會事件和新聞熱點, 原創性挖掘更多時事與背景, 分析梳理新聞的前因後果, 人物命運, 呈現權威觀點。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230102700 +0000" stop="20261230103000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230103000 +0000" stop="20261230110000 +0000">
-    <title lang="zh">新聞今日談</title>
-    <desc>《新聞今日談》: 節目針對當天最熱門時事問題, 在觀眾最關注的時刻即時作出評論, 讓觀眾更洞悉事件的真相。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230110000 +0000" stop="20261230115700 +0000">
-    <title lang="zh">華聞大直播</title>
-    <desc>《華聞大直播》: 報導兩岸三地和大中華地區的重大事件, 以及與您生活息息相關的最新資訊；第一時間直擊報導新聞時間, 關注時事和社會民生。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230115700 +0000" stop="20261230120000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230120000 +0000" stop="20261230122700 +0000">
-    <title lang="zh">鳳凰焦點新聞 2000</title>
-    <desc>《鳳凰焦點新聞》: 聚焦重大時政議題, 重大社會事件和新聞熱點, 原創性挖掘更多時事與背景, 分析梳理新聞的前因後果, 人物命運, 呈現權威觀點。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230122700 +0000" stop="20261230123000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230123000 +0000" stop="20261230130000 +0000">
-    <title lang="zh">鳳凰財經日報</title>
-    <desc>《鳳凰財經日報》每日精選當天最矚目的經濟數據, 世界各地的政經新聞, 並廣邀各方專家進行連線點評, 提供獨到精闢的見解。亦會向觀眾提供全方位的新聞視覺, 率先把握時局帶來的機遇。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230130000 +0000" stop="20261230135500 +0000">
-    <title lang="zh">時事直通車</title>
-    <desc>《時事直通車》: 節目專門網羅國際重大事件和其他集錦新聞、聚焦大陸、台灣及香港的要聞時事。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230135500 +0000" stop="20261230140000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230140000 +0000" stop="20261230143000 +0000">
-    <title lang="zh">總編輯時間</title>
-    <desc>《總編輯時間》: 鳳凰總編輯重點編選和剖析一天最值得注意的頭條新聞, 解構事情的來龍去脈, 讓觀眾以評論員的眼光看世界, 深度瞭解重點事項。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230143000 +0000" stop="20261230150000 +0000">
-    <title lang="zh">新聞今日談</title>
-    <desc>《新聞今日談》: 節目針對當天最熱門時事問題, 在觀眾最關注的時刻即時作出評論, 讓觀眾更洞悉事件的真相。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230150000 +0000" stop="20261230152700 +0000">
-    <title lang="zh">鳳凰焦點新聞 2300</title>
-    <desc>《鳳凰焦點新聞》: 聚焦重大時政議題, 重大社會事件和新聞熱點, 原創性挖掘更多時事與背景, 分析梳理新聞的前因後果, 人物命運, 呈現權威觀點。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230152700 +0000" stop="20261230153000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230153000 +0000" stop="20261230160000 +0000">
-    <title lang="zh">總編輯時間</title>
-    <desc>《總編輯時間》: 鳳凰總編輯重點編選和剖析一天最值得注意的頭條新聞, 解構事情的來龍去脈, 讓觀眾以評論員的眼光看世界, 深度瞭解重點事項。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230160000 +0000" stop="20261230165700 +0000">
-    <title lang="zh">鳳凰洲際快車</title>
-    <desc>《鳳凰洲際快車》是鳳凰衛視子夜時段的新聞資訊節目, 為您帶來兩岸三地, 以及國際社會的大小新聞、最新動態和局勢發展。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230165700 +0000" stop="20261230170000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230170000 +0000" stop="20261230172700 +0000">
-    <title lang="zh">鳳凰正點播報 0100</title>
-    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230172700 +0000" stop="20261230173000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230173000 +0000" stop="20261230180000 +0000">
-    <title lang="zh">金石財經</title>
-    <desc>《金石財經》精確對準匯股走勢, 鎖定最新金融行情, 結算每日熱門財經話題, 即日即時評論各項消息。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230180000 +0000" stop="20261230182700 +0000">
-    <title lang="zh">鳳凰正點播報 0100</title>
-    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230182700 +0000" stop="20261230183000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230183000 +0000" stop="20261230190000 +0000">
-    <title lang="zh">鳳凰財經日報</title>
-    <desc>《鳳凰財經日報》每日精選當天最矚目的經濟數據, 世界各地的政經新聞, 並廣邀各方專家進行連線點評, 提供獨到精闢的見解。亦會向觀眾提供全方位的新聞視覺, 率先把握時局帶來的機遇。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230190000 +0000" stop="20261230192700 +0000">
-    <title lang="zh">鳳凰正點播報 0100</title>
-    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230192700 +0000" stop="20261230193000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230193000 +0000" stop="20261230200000 +0000">
-    <title lang="zh">總編輯時間</title>
-    <desc>《總編輯時間》: 鳳凰總編輯重點編選和剖析一天最值得注意的頭條新聞, 解構事情的來龍去脈, 讓觀眾以評論員的眼光看世界, 深度瞭解重點事項。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230200000 +0000" stop="20261230202700 +0000">
-    <title lang="zh">鳳凰正點播報 0100</title>
-    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230202700 +0000" stop="20261230203000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230203000 +0000" stop="20261230205700 +0000">
-    <title lang="zh">鳳凰正點播報 0100</title>
-    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230205700 +0000" stop="20261230210000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230210000 +0000" stop="20261230212700 +0000">
-    <title lang="zh">鳳凰正點播報 0100</title>
-    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230212700 +0000" stop="20261230213000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230213000 +0000" stop="20261230220000 +0000">
-    <title lang="zh">新聞今日談</title>
-    <desc>《新聞今日談》: 節目針對當天最熱門時事問題, 在觀眾最關注的時刻即時作出評論, 讓觀眾更洞悉事件的真相。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230220000 +0000" stop="20261230222700 +0000">
-    <title lang="zh">鳳凰正點播報 0100</title>
-    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230222700 +0000" stop="20261230223000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230223000 +0000" stop="20261230230000 +0000">
-    <title lang="zh">鳳凰聚焦</title>
-    <desc>《鳳凰聚焦》: 關註重大時政選題, 重大社會事件和新聞熱點。原創性挖掘更多事實與背景。分析梳理新聞的前期後果, 人物命運, 呈現權威觀點。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230230000 +0000" stop="20261230235700 +0000">
-    <title lang="zh">鳳凰早班車</title>
-    <desc>《鳳凰早班車》: 透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊, 在早上率先向觀眾報導國際間最新發生的重大事情。</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410355" start="20261230235700 +0000" stop="20261231000000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
   <programme channel="410355" start="20261231000000 +0000" stop="20261231005700 +0000">
     <title lang="zh">鳳凰早班車</title>
     <desc>《鳳凰早班車》: 透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊, 在早上率先向觀眾報導國際間最新發生的重大事情。</desc>
@@ -634,130 +319,335 @@
     <desc />
     <date>2026-12-31</date>
   </programme>
-  <programme channel="410355" start="20270101000000 +0000" stop="20270102000000 +0000">
+  <programme channel="410355" start="20270101000000 +0000" stop="20270101005700 +0000">
     <title lang="zh">鳳凰早班車</title>
     <desc>《鳳凰早班車》: 透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊, 在早上率先向觀眾報導國際間最新發生的重大事情。</desc>
     <date>2027-01-01</date>
   </programme>
-<tv date="20261231073858 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/370177/20261230.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=370177&amp;date=20261230&amp;timezone=None" />
-<tv date="20261231075927 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/369244/20261230.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=369244&amp;date=20261230&amp;timezone=None" />
-<tv date="20261231075928 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/370183/20261230.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=370183&amp;date=20261230&amp;timezone=None" />
-<tv date="20261231075929 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/369248/20261230.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=369248&amp;date=20261230&amp;timezone=None" />
-<tv date="20261231075930 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/370173/20261230.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=370173&amp;date=20261230&amp;timezone=None">
+  <programme channel="410355" start="20270101005700 +0000" stop="20270101010000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101010000 +0000" stop="20270101012700 +0000">
+    <title lang="zh">鳳凰正點播報 0900</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101012700 +0000" stop="20270101013000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101013000 +0000" stop="20270101020000 +0000">
+    <title lang="zh">金石財經</title>
+    <desc>《金石財經》精確對準匯股走勢, 鎖定最新金融行情, 結算每日熱門財經話題, 即日即時評論各項消息。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101020000 +0000" stop="20270101025700 +0000">
+    <title lang="zh">鳳凰正點播報 1000</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101025700 +0000" stop="20270101030000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101030000 +0000" stop="20270101032700 +0000">
+    <title lang="zh">鳳凰正點播報 1100</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101032700 +0000" stop="20270101033000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101033000 +0000" stop="20270101040000 +0000">
+    <title lang="zh">總編輯時間</title>
+    <desc>《總編輯時間》: 鳳凰總編輯重點編選和剖析一天最值得注意的頭條新聞, 解構事情的來龍去脈, 讓觀眾以評論員的眼光看世界, 深度瞭解重點事項。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101040000 +0000" stop="20270101045500 +0000">
+    <title lang="zh">鳳凰午間專列</title>
+    <desc>《鳳凰午間專列》: 鳳凰中午的強檔新聞節目, 採取泛中華的報道態度, 關注中國內地的新聞, 也關注香港、台灣以及國際的新聞, 視野更廣闊, 話語空間亦突顯其獨特之處。節目簡潔、實事求事、快人一步, 將新聞帶給正在享用午餐的您, 讓您在休息時段毋須讀報而能輕鬆地接收全球最新出爐的新聞資訊。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101045500 +0000" stop="20270101050000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101050000 +0000" stop="20270101052700 +0000">
+    <title lang="zh">鳳凰正點播報 1300</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101052700 +0000" stop="20270101053000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101053000 +0000" stop="20270101060000 +0000">
+    <title lang="zh">金石財經</title>
+    <desc>《金石財經》精確對準匯股走勢, 鎖定最新金融行情, 結算每日熱門財經話題, 即日即時評論各項消息。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101060000 +0000" stop="20270101062700 +0000">
+    <title lang="zh">鳳凰正點播報 1400</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101062700 +0000" stop="20270101063000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101063000 +0000" stop="20270101070000 +0000">
+    <title lang="zh">總編輯時間</title>
+    <desc>《總編輯時間》: 鳳凰總編輯重點編選和剖析一天最值得注意的頭條新聞, 解構事情的來龍去脈, 讓觀眾以評論員的眼光看世界, 深度瞭解重點事項。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101070000 +0000" stop="20270101075700 +0000">
+    <title lang="zh">鳳凰正點播報 1500</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101075700 +0000" stop="20270101080000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101080000 +0000" stop="20270101085700 +0000">
+    <title lang="zh">鳳凰正點播報 1600</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101085700 +0000" stop="20270101090000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101090000 +0000" stop="20270101092700 +0000">
+    <title lang="zh">鳳凰正點播報 1700</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101092700 +0000" stop="20270101093000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101093000 +0000" stop="20270101100000 +0000">
+    <title lang="zh">金石財經</title>
+    <desc>《金石財經》精確對準匯股走勢, 鎖定最新金融行情, 結算每日熱門財經話題, 即日即時評論各項消息。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101100000 +0000" stop="20270101102700 +0000">
+    <title lang="zh">鳳凰焦點新聞 1800</title>
+    <desc>《鳳凰焦點新聞》: 聚焦重大時政議題, 重大社會事件和新聞熱點, 原創性挖掘更多時事與背景, 分析梳理新聞的前因後果, 人物命運, 呈現權威觀點。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101102700 +0000" stop="20270101103000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101103000 +0000" stop="20270101110000 +0000">
+    <title lang="zh">新聞今日談</title>
+    <desc>《新聞今日談》: 節目針對當天最熱門時事問題, 在觀眾最關注的時刻即時作出評論, 讓觀眾更洞悉事件的真相。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101110000 +0000" stop="20270101115700 +0000">
+    <title lang="zh">華聞大直播</title>
+    <desc>《華聞大直播》: 報導兩岸三地和大中華地區的重大事件, 以及與您生活息息相關的最新資訊；第一時間直擊報導新聞時間, 關注時事和社會民生。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101115700 +0000" stop="20270101120000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101120000 +0000" stop="20270101122700 +0000">
+    <title lang="zh">鳳凰焦點新聞 2000</title>
+    <desc>《鳳凰焦點新聞》: 聚焦重大時政議題, 重大社會事件和新聞熱點, 原創性挖掘更多時事與背景, 分析梳理新聞的前因後果, 人物命運, 呈現權威觀點。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101122700 +0000" stop="20270101123000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101123000 +0000" stop="20270101130000 +0000">
+    <title lang="zh">鳳凰財經日報</title>
+    <desc>《鳳凰財經日報》每日精選當天最矚目的經濟數據, 世界各地的政經新聞, 並廣邀各方專家進行連線點評, 提供獨到精闢的見解。亦會向觀眾提供全方位的新聞視覺, 率先把握時局帶來的機遇。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101130000 +0000" stop="20270101135500 +0000">
+    <title lang="zh">時事直通車</title>
+    <desc>《時事直通車》: 節目專門網羅國際重大事件和其他集錦新聞、聚焦大陸、台灣及香港的要聞時事。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101135500 +0000" stop="20270101140000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101140000 +0000" stop="20270101143000 +0000">
+    <title lang="zh">總編輯時間</title>
+    <desc>《總編輯時間》: 鳳凰總編輯重點編選和剖析一天最值得注意的頭條新聞, 解構事情的來龍去脈, 讓觀眾以評論員的眼光看世界, 深度瞭解重點事項。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101143000 +0000" stop="20270101150000 +0000">
+    <title lang="zh">新聞今日談</title>
+    <desc>《新聞今日談》: 節目針對當天最熱門時事問題, 在觀眾最關注的時刻即時作出評論, 讓觀眾更洞悉事件的真相。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101150000 +0000" stop="20270101152700 +0000">
+    <title lang="zh">鳳凰焦點新聞 2300</title>
+    <desc>《鳳凰焦點新聞》: 聚焦重大時政議題, 重大社會事件和新聞熱點, 原創性挖掘更多時事與背景, 分析梳理新聞的前因後果, 人物命運, 呈現權威觀點。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101152700 +0000" stop="20270101153000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101153000 +0000" stop="20270101160000 +0000">
+    <title lang="zh">總編輯時間</title>
+    <desc>《總編輯時間》: 鳳凰總編輯重點編選和剖析一天最值得注意的頭條新聞, 解構事情的來龍去脈, 讓觀眾以評論員的眼光看世界, 深度瞭解重點事項。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101160000 +0000" stop="20270101165700 +0000">
+    <title lang="zh">鳳凰洲際快車</title>
+    <desc>《鳳凰洲際快車》是鳳凰衛視子夜時段的新聞資訊節目, 為您帶來兩岸三地, 以及國際社會的大小新聞、最新動態和局勢發展。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101165700 +0000" stop="20270101170000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101170000 +0000" stop="20270101172700 +0000">
+    <title lang="zh">鳳凰正點播報 0100</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101172700 +0000" stop="20270101173000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101173000 +0000" stop="20270101180000 +0000">
+    <title lang="zh">金石財經</title>
+    <desc>《金石財經》精確對準匯股走勢, 鎖定最新金融行情, 結算每日熱門財經話題, 即日即時評論各項消息。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101180000 +0000" stop="20270101182700 +0000">
+    <title lang="zh">鳳凰正點播報 0100</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101182700 +0000" stop="20270101183000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101183000 +0000" stop="20270101190000 +0000">
+    <title lang="zh">鳳凰財經日報</title>
+    <desc>《鳳凰財經日報》每日精選當天最矚目的經濟數據, 世界各地的政經新聞, 並廣邀各方專家進行連線點評, 提供獨到精闢的見解。亦會向觀眾提供全方位的新聞視覺, 率先把握時局帶來的機遇。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101190000 +0000" stop="20270101192700 +0000">
+    <title lang="zh">鳳凰正點播報 0100</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101192700 +0000" stop="20270101193000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101193000 +0000" stop="20270101200000 +0000">
+    <title lang="zh">總編輯時間</title>
+    <desc>《總編輯時間》: 鳳凰總編輯重點編選和剖析一天最值得注意的頭條新聞, 解構事情的來龍去脈, 讓觀眾以評論員的眼光看世界, 深度瞭解重點事項。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101200000 +0000" stop="20270101202700 +0000">
+    <title lang="zh">鳳凰正點播報 0100</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101202700 +0000" stop="20270101203000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101203000 +0000" stop="20270101205700 +0000">
+    <title lang="zh">鳳凰正點播報 0100</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101205700 +0000" stop="20270101210000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101210000 +0000" stop="20270101212700 +0000">
+    <title lang="zh">鳳凰正點播報 0100</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101212700 +0000" stop="20270101213000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101213000 +0000" stop="20270101220000 +0000">
+    <title lang="zh">新聞今日談</title>
+    <desc>《新聞今日談》: 節目針對當天最熱門時事問題, 在觀眾最關注的時刻即時作出評論, 讓觀眾更洞悉事件的真相。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101220000 +0000" stop="20270101222700 +0000">
+    <title lang="zh">鳳凰正點播報 0100</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101222700 +0000" stop="20270101223000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101223000 +0000" stop="20270101230000 +0000">
+    <title lang="zh">鳳凰聚焦</title>
+    <desc>《鳳凰聚焦》: 關註重大時政選題, 重大社會事件和新聞熱點。原創性挖掘更多事實與背景。分析梳理新聞的前期後果, 人物命運, 呈現權威觀點。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101230000 +0000" stop="20270101235500 +0000">
+    <title lang="zh">鳳凰早班車</title>
+    <desc>《鳳凰早班車》: 透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊, 在早上率先向觀眾報導國際間最新發生的重大事情。</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270101235500 +0000" stop="20270102000000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410355" start="20270102000000 +0000" stop="20270103000000 +0000">
+    <title lang="zh">鳳凰早班車</title>
+    <desc>《鳳凰早班車》: 透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊, 在早上率先向觀眾報導國際間最新發生的重大事情。</desc>
+    <date>2027-01-02</date>
+  </programme>
+<tv date="20261231125950 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/370177/20261231.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=370177&amp;date=20261231&amp;timezone=None" />
+<tv date="20261231130006 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/369244/20261231.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=369244&amp;date=20261231&amp;timezone=None" />
+<tv date="20261231130015 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/370183/20261231.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=370183&amp;date=20261231&amp;timezone=None" />
+<tv date="20261231130020 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/369248/20261231.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=369248&amp;date=20261231&amp;timezone=None" />
+<tv date="20261231121411 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/370173/20261231.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=370173&amp;date=20261231&amp;timezone=None">
   <channel id="370173">
     <display-name lang="Taiwan">三立新聞iNEWS</display-name>
     <icon src="https://epg.pw/media/images/epg/2024/06/12/20240612110842913601_69.png" />
   </channel>
-  <programme channel="370173" start="20261230000000 +0000" stop="20261230010000 +0000">
-    <title lang="zh">iNEWS財經早報(普)(N)</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370173" start="20261230010000 +0000" stop="20261230015500 +0000">
-    <title lang="zh">iNEWS0900整點新聞(普)(N)</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370173" start="20261230015500 +0000" stop="20261230025500 +0000">
-    <title lang="zh">iNEWS1000整點新聞(普)(N)</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370173" start="20261230025500 +0000" stop="20261230035500 +0000">
-    <title lang="zh">iNEWS1100整點新聞(普)(N)</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370173" start="20261230035500 +0000" stop="20261230060000 +0000">
-    <title lang="zh">iNEWS財經午報(普)(N)</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370173" start="20261230060000 +0000" stop="20261230063000 +0000">
-    <title lang="zh">台股大贏家(普)(N)</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370173" start="20261230063000 +0000" stop="20261230070000 +0000">
-    <title lang="zh">iNEWS1430整點新聞(普)(N)</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370173" start="20261230070000 +0000" stop="20261230080000 +0000">
-    <title lang="zh">全球新食力(重)(普)(N)</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370173" start="20261230080000 +0000" stop="20261230090000 +0000">
-    <title lang="zh">iNEWS 1600 整點新聞(普)(N)</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370173" start="20261230090000 +0000" stop="20261230100000 +0000">
-    <title lang="zh">iNEWS財經晚報(普)(N)</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370173" start="20261230100000 +0000" stop="20261230115500 +0000">
-    <title lang="zh">1819錢進大頭條(普)(N)</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370173" start="20261230115500 +0000" stop="20261230123000 +0000">
-    <title lang="zh">iNEWS大世界(普)(N)</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370173" start="20261230123000 +0000" stop="20261230130000 +0000">
-    <title lang="zh">全民i彩券(首)(普)(N)</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370173" start="20261230130000 +0000" stop="20261230140000 +0000">
-    <title lang="zh">關我什麼事2100(首)(普)(N)</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370173" start="20261230140000 +0000" stop="20261230150000 +0000">
-    <title lang="zh">關我什麼事2200(首)(普)(N)</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370173" start="20261230150000 +0000" stop="20261230160000 +0000">
-    <title lang="zh">2300iNEWS財經夜世界(普)(N)</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370173" start="20261230160000 +0000" stop="20261230180000 +0000">
-    <title lang="zh">新台派上線(重)(普)(N)</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370173" start="20261230180000 +0000" stop="20261230200000 +0000">
-    <title lang="zh">1819錢進大頭條(重)(普)(N)</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370173" start="20261230200000 +0000" stop="20261230210000 +0000">
-    <title lang="zh">台灣新思路(重)(普)(N)</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370173" start="20261230210000 +0000" stop="20261230220000 +0000">
-    <title lang="zh">關我什麼事2100(重)(普)(N)</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370173" start="20261230220000 +0000" stop="20261230230000 +0000">
-    <title lang="zh">關我什麼事2200(重)(普)(N)</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370173" start="20261230230000 +0000" stop="20261231000000 +0000">
-    <title lang="zh">iNEWS財經早報(普)(N)</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
   <programme channel="370173" start="20261231000000 +0000" stop="20261231010000 +0000">
     <title lang="zh">iNEWS財經早報(普)(N)</title>
     <desc />
@@ -868,131 +758,126 @@
     <desc />
     <date>2026-12-31</date>
   </programme>
-  <programme channel="370173" start="20270101000000 +0000" stop="20270102000000 +0000">
+  <programme channel="370173" start="20270101000000 +0000" stop="20270101010000 +0000">
     <title lang="zh">iNEWS財經早報(普)(N)</title>
     <desc />
     <date>2027-01-01</date>
   </programme>
-<tv date="20261231073901 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/370172/20261230.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=370172&amp;date=20261230&amp;timezone=None">
+  <programme channel="370173" start="20270101010000 +0000" stop="20270101015500 +0000">
+    <title lang="zh">iNEWS0900整點新聞(普)(N)</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370173" start="20270101015500 +0000" stop="20270101025500 +0000">
+    <title lang="zh">iNEWS1000整點新聞(普)(N)</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370173" start="20270101025500 +0000" stop="20270101035500 +0000">
+    <title lang="zh">iNEWS1100整點新聞(普)(N)</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370173" start="20270101035500 +0000" stop="20270101060000 +0000">
+    <title lang="zh">iNEWS財經午報(普)(N)</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370173" start="20270101060000 +0000" stop="20270101063000 +0000">
+    <title lang="zh">台股大贏家(普)(N)</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370173" start="20270101063000 +0000" stop="20270101070000 +0000">
+    <title lang="zh">iNEWS1430整點新聞(普)(N)</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370173" start="20270101070000 +0000" stop="20270101080000 +0000">
+    <title lang="zh">全球新食力(重)(普)(N)</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370173" start="20270101080000 +0000" stop="20270101090000 +0000">
+    <title lang="zh">iNEWS 1600 整點新聞(普)(N)</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370173" start="20270101090000 +0000" stop="20270101100000 +0000">
+    <title lang="zh">iNEWS財經晚報(普)(N)</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370173" start="20270101100000 +0000" stop="20270101115500 +0000">
+    <title lang="zh">1819錢進大頭條(普)(N)</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370173" start="20270101115500 +0000" stop="20270101123000 +0000">
+    <title lang="zh">iNEWS大世界(普)(N)</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370173" start="20270101123000 +0000" stop="20270101130000 +0000">
+    <title lang="zh">全民i彩券(首)(普)(N)</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370173" start="20270101130000 +0000" stop="20270101140000 +0000">
+    <title lang="zh">關我什麼事2100(首)(普)(N)</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370173" start="20270101140000 +0000" stop="20270101150000 +0000">
+    <title lang="zh">關我什麼事2200(首)(普)(N)</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370173" start="20270101150000 +0000" stop="20270101160000 +0000">
+    <title lang="zh">2300iNEWS財經夜世界(普)(N)</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370173" start="20270101160000 +0000" stop="20270101180000 +0000">
+    <title lang="zh">新台派上線(重)(普)(N)</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370173" start="20270101180000 +0000" stop="20270101200000 +0000">
+    <title lang="zh">1819錢進大頭條(重)(普)(N)</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370173" start="20270101200000 +0000" stop="20270101210000 +0000">
+    <title lang="zh">全球新食力(重)(普)(N)</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370173" start="20270101210000 +0000" stop="20270101220000 +0000">
+    <title lang="zh">關我什麼事2100(重)(普)(N)</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370173" start="20270101220000 +0000" stop="20270101230000 +0000">
+    <title lang="zh">關我什麼事2200(重)(普)(N)</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370173" start="20270101230000 +0000" stop="20270102000000 +0000">
+    <title lang="zh">祝你健康(重)(普)(N)</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370173" start="20270102000000 +0000" stop="20270103000000 +0000">
+    <title lang="zh">全球新食力(首)(普)(N)</title>
+    <desc />
+    <date>2027-01-02</date>
+  </programme>
+<tv date="20261231121359 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/370172/20261231.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=370172&amp;date=20261231&amp;timezone=None">
   <channel id="370172">
     <display-name lang="Taiwan">民視新聞台</display-name>
     <icon src="https://epg.pw/media/images/epg/2024/06/12/20240612110836326598_60.png" />
   </channel>
-  <programme channel="370172" start="20261230000000 +0000" stop="20261230003000 +0000">
-    <title lang="zh">民視八點晨間新聞【普】</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370172" start="20261230003000 +0000" stop="20261230010000 +0000">
-    <title lang="zh">國際早報【普】</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370172" start="20261230010000 +0000" stop="20261230020000 +0000">
-    <title lang="zh">民視九點新聞【普】</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370172" start="20261230020000 +0000" stop="20261230025600 +0000">
-    <title lang="zh">民視十點台語新聞【普】</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370172" start="20261230025600 +0000" stop="20261230030000 +0000">
-    <title lang="zh">飛閱文學地景XII【普】(E12)</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370172" start="20261230030000 +0000" stop="20261230035000 +0000">
-    <title lang="zh">民視十一點新聞【普】</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370172" start="20261230035000 +0000" stop="20261230055000 +0000">
-    <title lang="zh">民視午間新聞【普】</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370172" start="20261230055000 +0000" stop="20261230080000 +0000">
-    <title lang="zh">頭家來開講【普】(E418)</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370172" start="20261230080000 +0000" stop="20261230083000 +0000">
-    <title lang="zh">民視四點新聞【普】</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370172" start="20261230083000 +0000" stop="20261230090000 +0000">
-    <title lang="zh">民視國際新聞【普】</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370172" start="20261230090000 +0000" stop="20261230102500 +0000">
-    <title lang="zh">民視晚間新聞【普】</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370172" start="20261230102500 +0000" stop="20261230115500 +0000">
-    <title lang="zh">民視晚間新聞【普】</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370172" start="20261230115500 +0000" stop="20261230125500 +0000">
-    <title lang="zh">台灣最前線【普】(E2691)</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370172" start="20261230125500 +0000" stop="20261230135500 +0000">
-    <title lang="zh">台灣最前線【普】(E2691)</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370172" start="20261230135500 +0000" stop="20261230153000 +0000">
-    <title lang="zh">台灣向前行【普】(E2178)</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370172" start="20261230153000 +0000" stop="20261230170000 +0000">
-    <title lang="zh">民視午夜新聞【普】</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370172" start="20261230170000 +0000" stop="20261230180000 +0000">
-    <title lang="zh">台灣看世界【普】</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370172" start="20261230180000 +0000" stop="20261230193000 +0000">
-    <title lang="zh">台灣向前行【普】(E2178)</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370172" start="20261230193000 +0000" stop="20261230203000 +0000">
-    <title lang="zh">台灣最前線【普】(E2691)</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370172" start="20261230203000 +0000" stop="20261230213000 +0000">
-    <title lang="zh">台灣最前線【普】(E2691)</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370172" start="20261230213000 +0000" stop="20261230220000 +0000">
-    <title lang="zh">民視五點晨間新聞【普】</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370172" start="20261230220000 +0000" stop="20261230230000 +0000">
-    <title lang="zh">民視六點晨間新聞【普】</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370172" start="20261230230000 +0000" stop="20261231000000 +0000">
-    <title lang="zh">民視七點晨間新聞【普】</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
   <programme channel="370172" start="20261231000000 +0000" stop="20261231003000 +0000">
     <title lang="zh">民視八點晨間新聞【普】</title>
     <desc />
@@ -1103,129 +988,129 @@
     <desc />
     <date>2026-12-31</date>
   </programme>
-  <programme channel="370172" start="20270101000000 +0000" stop="20270102000000 +0000">
+  <programme channel="370172" start="20270101000000 +0000" stop="20270101003000 +0000">
     <title lang="zh">民視八點晨間新聞【普】</title>
     <desc />
     <date>2027-01-01</date>
   </programme>
-<tv date="20261231073858 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/369324/20261230.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=369324&amp;date=20261230&amp;timezone=None" />
-<tv date="20261231075933 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/415097/20261230.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=415097&amp;date=20261230&amp;timezone=None" />
-<tv date="20261231075937 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/369318/20261230.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=369318&amp;date=20261230&amp;timezone=None" />
-<tv date="20261231075941 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/370171/20261230.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=370171&amp;date=20261230&amp;timezone=None">
+  <programme channel="370172" start="20270101003000 +0000" stop="20270101010000 +0000">
+    <title lang="zh">國際早報【普】</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370172" start="20270101010000 +0000" stop="20270101020000 +0000">
+    <title lang="zh">民視九點新聞【普】</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370172" start="20270101020000 +0000" stop="20270101030000 +0000">
+    <title lang="zh">民視十點台語新聞【普】</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370172" start="20270101030000 +0000" stop="20270101035000 +0000">
+    <title lang="zh">民視十一點新聞【普】</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370172" start="20270101035000 +0000" stop="20270101055000 +0000">
+    <title lang="zh">民視午間新聞【普】</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370172" start="20270101055000 +0000" stop="20270101080000 +0000">
+    <title lang="zh">頭家來開講【普】(E420)</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370172" start="20270101080000 +0000" stop="20270101083000 +0000">
+    <title lang="zh">民視四點新聞【普】</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370172" start="20270101083000 +0000" stop="20270101090000 +0000">
+    <title lang="zh">民視國際新聞【普】</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370172" start="20270101090000 +0000" stop="20270101102500 +0000">
+    <title lang="zh">民視晚間新聞【普】</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370172" start="20270101102500 +0000" stop="20270101115500 +0000">
+    <title lang="zh">民視晚間新聞【普】</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370172" start="20270101115500 +0000" stop="20270101125500 +0000">
+    <title lang="zh">台灣最前線【普】(E2693)</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370172" start="20270101125500 +0000" stop="20270101135500 +0000">
+    <title lang="zh">台灣最前線【普】(E2693)</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370172" start="20270101135500 +0000" stop="20270101153000 +0000">
+    <title lang="zh">台灣向前行【普】(E2180)</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370172" start="20270101153000 +0000" stop="20270101170000 +0000">
+    <title lang="zh">民視午夜新聞【普】</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370172" start="20270101170000 +0000" stop="20270101180000 +0000">
+    <title lang="zh">台灣看世界【普】</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370172" start="20270101180000 +0000" stop="20270101193000 +0000">
+    <title lang="zh">台灣向前行【普】(E2180)</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370172" start="20270101193000 +0000" stop="20270101203000 +0000">
+    <title lang="zh">台灣最前線【普】(E2693)</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370172" start="20270101203000 +0000" stop="20270101213000 +0000">
+    <title lang="zh">台灣最前線【普】(E2693)</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370172" start="20270101213000 +0000" stop="20270101220000 +0000">
+    <title lang="zh">民視五點晨間新聞【普】</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370172" start="20270101220000 +0000" stop="20270101230000 +0000">
+    <title lang="zh">民視六點晨間新聞【普】</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370172" start="20270101230000 +0000" stop="20270102000000 +0000">
+    <title lang="zh">民視七點晨間新聞【普】</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370172" start="20270102000000 +0000" stop="20270103000000 +0000">
+    <title lang="zh">民視八點晨間新聞【普】</title>
+    <desc />
+    <date>2027-01-02</date>
+  </programme>
+<tv date="20261231130024 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/369324/20261231.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=369324&amp;date=20261231&amp;timezone=None" />
+<tv date="20261231130026 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/415097/20261231.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=415097&amp;date=20261231&amp;timezone=None" />
+<tv date="20261231130028 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/369318/20261231.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=369318&amp;date=20261231&amp;timezone=None" />
+<tv date="20261231130030 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/370171/20261231.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=370171&amp;date=20261231&amp;timezone=None">
   <channel id="370171">
     <display-name lang="Taiwan">華視新聞</display-name>
     <icon src="https://epg.pw/media/images/epg/2024/06/12/20240612110829650925_83.png" />
   </channel>
-  <programme channel="370171" start="20261230000000 +0000" stop="20261230010000 +0000">
-    <title lang="zh">GOOD Morning台灣</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370171" start="20261230010000 +0000" stop="20261230020000 +0000">
-    <title lang="zh">華視0900整點新聞</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370171" start="20261230020000 +0000" stop="20261230030000 +0000">
-    <title lang="zh">華視1000新聞搶先報</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370171" start="20261230030000 +0000" stop="20261230035800 +0000">
-    <title lang="zh">華視1100新聞搶先報</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370171" start="20261230035800 +0000" stop="20261230050000 +0000">
-    <title lang="zh">華視午間新聞</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370171" start="20261230050000 +0000" stop="20261230060000 +0000">
-    <title lang="zh">華視1300午間新聞</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370171" start="20261230060000 +0000" stop="20261230070000 +0000">
-    <title lang="zh">華視1400整點新聞</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370171" start="20261230070000 +0000" stop="20261230080000 +0000">
-    <title lang="zh">華視1500整點新聞</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370171" start="20261230080000 +0000" stop="20261230085300 +0000">
-    <title lang="zh">華視在地新聞</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370171" start="20261230085300 +0000" stop="20261230120000 +0000">
-    <title lang="zh">華視新聞晚報</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370171" start="20261230120000 +0000" stop="20261230130000 +0000">
-    <title lang="zh">華視2000整點新聞</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370171" start="20261230130000 +0000" stop="20261230140000 +0000">
-    <title lang="zh">World News 9</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370171" start="20261230140000 +0000" stop="20261230150000 +0000">
-    <title lang="zh">52政經點</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370171" start="20261230150000 +0000" stop="20261230155500 +0000">
-    <title lang="zh">華視夜間新聞</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370171" start="20261230155500 +0000" stop="20261230170000 +0000">
-    <title lang="zh">華視2400夜間新聞</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370171" start="20261230170000 +0000" stop="20261230180000 +0000">
-    <title lang="zh">World News 9</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370171" start="20261230180000 +0000" stop="20261230190000 +0000">
-    <title lang="zh">華視2400夜間新聞</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370171" start="20261230190000 +0000" stop="20261230200000 +0000">
-    <title lang="zh">World News 9</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370171" start="20261230200000 +0000" stop="20261230210000 +0000">
-    <title lang="zh">華視2400夜間新聞</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370171" start="20261230210000 +0000" stop="20261230220000 +0000">
-    <title lang="zh">World News 9</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370171" start="20261230220000 +0000" stop="20261230230000 +0000">
-    <title lang="zh">華視2400夜間新聞</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="370171" start="20261230230000 +0000" stop="20261231000000 +0000">
-    <title lang="zh">GOOD Morning台灣</title>
-    <desc />
-    <date>2026-12-30</date>
-  </programme>
   <programme channel="370171" start="20261231000000 +0000" stop="20261231010000 +0000">
     <title lang="zh">GOOD Morning台灣</title>
     <desc />
@@ -1316,161 +1201,131 @@
     <desc />
     <date>2026-12-31</date>
   </programme>
-  <programme channel="370171" start="20270101000000 +0000" stop="20270102000000 +0000">
+  <programme channel="370171" start="20270101000000 +0000" stop="20270101010000 +0000">
     <title lang="zh">GOOD Morning台灣</title>
     <desc />
     <date>2027-01-01</date>
   </programme>
-<tv date="20261231075945 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/335029/20261230.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=335029&amp;date=20261230&amp;timezone=None" />
-<tv date="20261231075949 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/369749/20261230.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=369749&amp;date=20261230&amp;timezone=None" />
-<tv date="20261231075953 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/403819/20261230.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=403819&amp;date=20261230&amp;timezone=None" />
-<tv date="20261231075957 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/412098/20261230.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=412098&amp;date=20261230&amp;timezone=None" />
-<tv date="20261231080002 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/405729/20261231.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=405729&amp;date=20261231&amp;timezone=None" />
-<tv date="20261231064620 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/410308/20261230.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=410308&amp;date=20261230&amp;timezone=None">
+  <programme channel="370171" start="20270101010000 +0000" stop="20270101020000 +0000">
+    <title lang="zh">華視0900整點新聞</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370171" start="20270101020000 +0000" stop="20270101030000 +0000">
+    <title lang="zh">華視1000新聞搶先報</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370171" start="20270101030000 +0000" stop="20270101035800 +0000">
+    <title lang="zh">華視1100新聞搶先報</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370171" start="20270101035800 +0000" stop="20270101050000 +0000">
+    <title lang="zh">華視午間新聞</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370171" start="20270101050000 +0000" stop="20270101060000 +0000">
+    <title lang="zh">華視1300午間新聞</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370171" start="20270101060000 +0000" stop="20270101070000 +0000">
+    <title lang="zh">華視1400整點新聞</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370171" start="20270101070000 +0000" stop="20270101080000 +0000">
+    <title lang="zh">華視1500整點新聞</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370171" start="20270101080000 +0000" stop="20270101085300 +0000">
+    <title lang="zh">華視在地新聞</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370171" start="20270101085300 +0000" stop="20270101120000 +0000">
+    <title lang="zh">華視新聞晚報</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370171" start="20270101120000 +0000" stop="20270101130000 +0000">
+    <title lang="zh">華視2000整點新聞</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370171" start="20270101130000 +0000" stop="20270101140000 +0000">
+    <title lang="zh">World News 9</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370171" start="20270101140000 +0000" stop="20270101150000 +0000">
+    <title lang="zh">52政經點</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370171" start="20270101150000 +0000" stop="20270101155500 +0000">
+    <title lang="zh">華視夜間新聞</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370171" start="20270101155500 +0000" stop="20270101170000 +0000">
+    <title lang="zh">華視2400夜間新聞</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370171" start="20270101170000 +0000" stop="20270101180000 +0000">
+    <title lang="zh">World News 9</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370171" start="20270101180000 +0000" stop="20270101190000 +0000">
+    <title lang="zh">華視2400夜間新聞</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370171" start="20270101190000 +0000" stop="20270101200000 +0000">
+    <title lang="zh">World News 9</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370171" start="20270101200000 +0000" stop="20270101210000 +0000">
+    <title lang="zh">華視2400夜間新聞</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370171" start="20270101210000 +0000" stop="20270101220000 +0000">
+    <title lang="zh">World News 9</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370171" start="20270101220000 +0000" stop="20270101230000 +0000">
+    <title lang="zh">華視2400夜間新聞</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370171" start="20270101230000 +0000" stop="20270102000000 +0000">
+    <title lang="zh">GOOD Morning台灣</title>
+    <desc />
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="370171" start="20270102000000 +0000" stop="20270103000000 +0000">
+    <title lang="zh">GOOD Morning台灣</title>
+    <desc />
+    <date>2027-01-02</date>
+  </programme>
+<tv date="20261231130031 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/335029/20261231.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=335029&amp;date=20261231&amp;timezone=None" />
+<tv date="20261231130032 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/369749/20261231.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=369749&amp;date=20261231&amp;timezone=None" />
+<tv date="20261231130033 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/403819/20261231.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=403819&amp;date=20261231&amp;timezone=None" />
+<tv date="20261231130034 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/412098/20261231.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=412098&amp;date=20261231&amp;timezone=None" />
+<tv date="20261231130035 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/405729/20261231.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=405729&amp;date=20261231&amp;timezone=None" />
+<tv date="20261231125340 +0800" generator-info-name="epg.pw" generator-info-url="https://epg.pw/channels/410308/20261231.html" source-info-name="FREE EPG" source-info-url="https://epg.pw/api/epg.xml?channel_id=410308&amp;date=20261231&amp;timezone=None">
   <channel id="410308">
     <display-name lang="Hong Kong">Bloomberg Television</display-name>
     <icon src="https://epg.pw/media/images/epg/2025/01/28/20250128173252754492_70" />
   </channel>
-  <programme channel="410308" start="20261230000000 +0000" stop="20261230003000 +0000">
-    <title lang="zh">The Circuit 第5季第3集 -Anthropic Co</title>
-    <desc>Anthropic Co-Founders Dario and Daniela Amodei (Part 1). Emily meets Anthropic co-founders Dario and Daniela Amodei for a rare, in-depth discussion of the startup's origin story.</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410308" start="20261230003000 +0000" stop="20261230010000 +0000">
-    <title lang="zh">The Circuit 第5季第4集 -Anthropic Co</title>
-    <desc>Anthropic Co-Founders Dario and Daniela Amodei (Part 2). Emily meets Anthropic co-founders Dario and Daniela Amodei for a rare, in-depth discussion of the startup's origin story.</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410308" start="20261230010000 +0000" stop="20261230013000 +0000">
-    <title lang="zh">The Circuit 第6季第1集 </title>
-    <desc>A fast-paced, dynamic series that lives at the intersection of culture, tech, entertainment, and business. Hosted by high-profile journalist Emily Chang.</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410308" start="20261230013000 +0000" stop="20261230020000 +0000">
-    <title lang="zh">The Circuit 第6季第2集 </title>
-    <desc>Emily travels to San Francisco to meet Tekedra Mawakana, Waymo's co-CEO, and asks how a career overseeing technological pivots prepared her for the top job.</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410308" start="20261230020000 +0000" stop="20261230023000 +0000">
-    <title lang="zh">The Circuit 第6季第4集 </title>
-    <desc>Emily travels to Paris, Seoul and Los Angeles to explore Netflix's next chapter in the entertainment world.</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410308" start="20261230023000 +0000" stop="20261230030000 +0000">
-    <title lang="zh">The Circuit 第6季第5集 </title>
-    <desc>Emily travels to Paris, Seoul and Los Angeles to explore Netflix's next chapter in the entertainment world.</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410308" start="20261230030000 +0000" stop="20261230033000 +0000">
-    <title lang="zh">The Deal With Alex Rodriguez And Jason Kelly 第4季第7集 -Dynasty Equity Co</title>
-    <desc>Showcasing intimate conversations with business titans and sports champions that reveal their investment philosophies, missed opportunities and more.</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410308" start="20261230033000 +0000" stop="20261230040000 +0000">
-    <title lang="zh">The Deal With Alex Rodriguez And Jason Kelly 第4季第8集 </title>
-    <desc>Alex and Jason talk with Henrik Lundqvist, the Hall of Fame hockey player and Madison Square Garden ambassador, about how he built his second career.</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410308" start="20261230040000 +0000" stop="20261230043000 +0000">
-    <title lang="zh">The Deal With Alex Rodriguez And Jason Kelly 第4季第9集 </title>
-    <desc>Alex and Jason talk with the sports broadcaster Taylor Rooks about the art of the interview.</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410308" start="20261230043000 +0000" stop="20261230050000 +0000">
-    <title lang="zh">The Deal With Alex Rodriguez And Jason Kelly 第4季第10集 </title>
-    <desc>Alex and Jason talk with the Atlanta Dream's Renee Montgomery about why she decided to retire from the WNBA to co-own the team.</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410308" start="20261230050000 +0000" stop="20261230053000 +0000">
-    <title lang="zh">Bloomberg Primer 第2季第1集 </title>
-    <desc>Chinese companies dominate the EV battery supply chain and are expanding rapidly outside their home market. Meanwhile, competitors are looking to new chemistries to leapfrog the leading tech.</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410308" start="20261230053000 +0000" stop="20261230060000 +0000">
-    <title lang="zh">Bloomberg Primer 第2季第2集 </title>
-    <desc>Humanoid robots that use AI are going mainstream, but they're far from proven. With billions of dollars invested, can they deliver real-world value or will they fall short of the hype?</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410308" start="20261230060000 +0000" stop="20261230063000 +0000">
-    <title lang="zh">Bloomberg Primer 第2季第3集 </title>
-    <desc>Semiconductors power modern technology, from AI to everyday devices. Now, global tensions and rising demand are forcing the chip supply chain to adapt.</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410308" start="20261230063000 +0000" stop="20261230070000 +0000">
-    <title lang="zh">Bloomberg Primer 第2季第4集 </title>
-    <desc>Nuclear power is attempting a comeback, but producing the necessary fuel is complex. Can new technologies and supply chains scale to power the next generation of reactors?</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410308" start="20261230070000 +0000" stop="20261230073000 +0000">
-    <title lang="zh">Bloomberg Primer 第2季第5集 </title>
-    <desc>Flooding is rising worldwide, driving a global push for climate adaptation. From tunnels to seawalls to fly farms, can these solutions keep up with accelerating global warming?</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410308" start="20261230073000 +0000" stop="20261230080000 +0000">
-    <title lang="zh">Bloomberg Primer 第2季第6集 </title>
-    <desc>How the Electrical Grid Is Being Rebuilt for AI. AI's rapid growth is pushing global energy demand skyward. Now, companies from China to Nigeria are investing in new tech to power the future.</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410308" start="20261230080000 +0000" stop="20261230083000 +0000">
-    <title lang="zh">The Mishal Husain Show</title>
-    <desc>Mishal Husain, one of Britain's best interviewers, brings her signature blend of curiosity and tenacity to weekly conversations with world leaders, business titans and cultural icons.</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410308" start="20261230083000 +0000" stop="20261230090000 +0000">
-    <title lang="zh">The Mishal Husain Show 第1季第57集 </title>
-    <desc>Mishal Husain brings her signature blend of curiosity and tenacity to weekly conversations with world leaders, business titans and cultural icons. Today, David Cameron.</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410308" start="20261230090000 +0000" stop="20261230093000 +0000">
-    <title lang="zh">The Mishal Husain Show 第1季第49集 </title>
-    <desc>Mishal speaks with Maggie Haberman.</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410308" start="20261230093000 +0000" stop="20261230100000 +0000">
-    <title lang="zh">The Mishal Husain Show 第1季第45集 </title>
-    <desc>Mishal Husain brings her signature blend of curiosity and tenacity to weekly conversations with world leaders. In this episode, Hamid Karzai, former president of Afghanistan.</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410308" start="20261230100000 +0000" stop="20261230103000 +0000">
-    <title lang="zh">Bloomberg Screentime</title>
-    <desc>Bloomberg Screentime brings together Hollywood's biggest names to explore how streaming, creators, consolidation and AI are reshaping the entertainment industry.</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410308" start="20261230103000 +0000" stop="20261230110000 +0000">
-    <title lang="zh">Best Of Bloomberg Women, Money &amp; Power Event 2026</title>
-    <desc>Bloomberg's Women, Money and Power returns to London for a third year, bringing together some of the most influential female leaders in business and finance.</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410308" start="20261230110000 +0000" stop="20261230140000 +0000">
-    <title lang="zh">Bloomberg Surveillance</title>
-    <desc>Daily conversations with leaders and decision makers from Wall Street to Washington and beyond. Hosted by Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern.</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410308" start="20261230140000 +0000" stop="20261230220000 +0000">
-    <title lang="zh">Bloomberg Markets</title>
-    <desc>Bloomberg Markets is focused on bringing you the most important global business and breaking markets news and information as it happens.</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410308" start="20261230220000 +0000" stop="20261230223000 +0000">
-    <title lang="zh">The Deal With Alex Rodriguez And Jason Kelly 第4季第11集 </title>
-    <desc>Alex and Jason talk with entrepreneur and investor Alexis Ohanian at Bloomberg's Power Players conference about investing in women's sports.</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410308" start="20261230223000 +0000" stop="20261230230000 +0000">
-    <title lang="zh">The Deal With Alex Rodriguez And Jason Kelly 第4季第12集 </title>
-    <desc>Alex and Jason talk with WWE president Nick Khan at Bloomberg's Screentime conference about his deals with Netflix and ESPN.</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410308" start="20261230230000 +0000" stop="20261230233000 +0000">
-    <title lang="zh">How Larry Ellison Built His Empire</title>
-    <desc>Expanding from database software into AI and media, Larry Ellison is placing his biggest bets yet. Bloomberg Originals explores what drives the 82-year-old tech billionaire.</desc>
-    <date>2026-12-30</date>
-  </programme>
-  <programme channel="410308" start="20261230233000 +0000" stop="20261231000000 +0000">
-    <title lang="zh">Bloomberg Screentime</title>
-    <desc>Bloomberg Screentime brings together Hollywood's biggest names to explore how streaming, creators, consolidation and AI are reshaping the entertainment industry.</desc>
-    <date>2026-12-30</date>
-  </programme>
   <programme channel="410308" start="20261231000000 +0000" stop="20261231003000 +0000">
     <title lang="zh">Businessweek Convenes: A Frank Conversation On Ai &amp; Hollywood</title>
     <desc>From Bloomberg Screentime, Hollywood leaders examine how AI is reshaping the business of entertainment, from creative work and jobs to economics and ownership.</desc>
@@ -1636,10 +1491,155 @@
     <desc>Rebecca Chasen of Knicks Film School and Shaun of The Knicks Wall join Ian Schafer to explore how independent creators are turning sports fandom into audiences, influence, and revenue.</desc>
     <date>2026-12-31</date>
   </programme>
-  <programme channel="410308" start="20270101000000 +0000" stop="20270102000000 +0000">
+  <programme channel="410308" start="20270101000000 +0000" stop="20270101010000 +0000">
     <title lang="zh">Post Credits 第1季第10集 </title>
     <desc>Hollywood needed its biggest stars. Does YouTube? Reza Izad joins Ian Schafer on Post Credits to explore who holds the power as the creator economy and Hollywood converge.</desc>
     <date>2027-01-01</date>
   </programme>
-<!-- generated at 2026-12-31 00:00:02 UTC -->
+  <programme channel="410308" start="20270101010000 +0000" stop="20270101020000 +0000">
+    <title lang="zh">Post Credits 第1季第11集 </title>
+    <desc>Ian Schafer sits down with McPherson to trace his path from the MLB Fan Cave and MTV to Jomboy Media and New York sports radio.</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410308" start="20270101020000 +0000" stop="20270101030000 +0000">
+    <title lang="zh">Post Credits 第1季第12集 </title>
+    <desc>VICE Studios president Amy Powell backs pitches, not finished films. She tells Ian Schafer how she weighs 50 Cent's PAYDAY and Pablo Torre's series, and what VICE keeps if they hit.</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410308" start="20270101030000 +0000" stop="20270101040000 +0000">
+    <title lang="zh">Post Credits 第1季第13集 </title>
+    <desc>Kayvon Thibodeaux tells Ian Schafer how he won equity in companies while at Oregon, where middlemen take too much of NIL deals, and why why ex-players should represent athletes.</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410308" start="20270101040000 +0000" stop="20270101050000 +0000">
+    <title lang="zh">Bloomberg Investigates 第6季第4集 </title>
+    <desc>A year following a group of lawyers as they sue the Department of Homeland Security and scramble to help free those arrested under Donald Trump's immigration policies.</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410308" start="20270101050000 +0000" stop="20270101060000 +0000">
+    <title lang="zh">Bloomberg Investigates </title>
+    <desc>Gold built South Africa, but mining kills some who dig for it. In Stilfontein, a disaster that trapped miners underground reveals how a quest for gold became a story of hunger, survival and death.</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410308" start="20270101060000 +0000" stop="20270101070000 +0000">
+    <title lang="zh">Bloomberg Investigates 第5季第5集 </title>
+    <desc>A police raid in a small town in the Philippines revealed a young mayor's alleged connections to a $2 billion Singapore money laundering scandal and Chinese espionage.</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410308" start="20270101070000 +0000" stop="20270101080000 +0000">
+    <title lang="zh">Bloomberg Investigates 第5季第6集 </title>
+    <desc>How Wall Street Found Riches in America's Zombie Debts. Bloomberg uncover how outdated laws and predatory tactics have left millions at risk during the hidden housing crisis sweeping the US.</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410308" start="20270101080000 +0000" stop="20270101090000 +0000">
+    <title lang="zh">Bloomberg Investigates 第5季第7集 </title>
+    <desc>The story of how an Arizona woman's house became a gateway for North Korea's IT operatives - an underground 'laptop farm' that infiltrated US companies and pumped millions to the regime.</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410308" start="20270101090000 +0000" stop="20270101100000 +0000">
+    <title lang="zh">The Circuit 第6季第3集 </title>
+    <desc>An inside look at Nvidia CEO Jensen Huang just weeks before he revealed an extramarital affair with a woman the US reportedly suspects to be a Chinese spy.</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410308" start="20270101100000 +0000" stop="20270101110000 +0000">
+    <title lang="zh">Bloomberg Investigates </title>
+    <desc>Examining the ignored warnings and missed opportunities that preceded the Wang Fuk Court disaster, which continues to devastate the families of the dead and the fire's survivors to this day.</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410308" start="20270101110000 +0000" stop="20270101120000 +0000">
+    <title lang="zh">Bloomberg Investigates 第6季第4集 </title>
+    <desc>A year following a group of lawyers as they sue the Department of Homeland Security and scramble to help free those arrested under Donald Trump's immigration policies.</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410308" start="20270101120000 +0000" stop="20270101130000 +0000">
+    <title lang="zh">Bloomberg Primer</title>
+    <desc>This six-part, planet-spanning series offers a comprehensive look at the 'impossible' industries vying to shape our future.</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410308" start="20270101130000 +0000" stop="20270101140000 +0000">
+    <title lang="zh">Bloomberg Primer</title>
+    <desc>This six-part, planet-spanning series offers a comprehensive look at the 'impossible' industries vying to shape our future.</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410308" start="20270101140000 +0000" stop="20270101143000 +0000">
+    <title lang="zh">Bloomberg Screentime</title>
+    <desc>Bloomberg Screentime brings together Hollywood's biggest names to explore how streaming, creators, consolidation and AI are reshaping the entertainment industry.</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410308" start="20270101143000 +0000" stop="20270101150000 +0000">
+    <title lang="zh">Businessweek Convenes: A Frank Conversation On Ai &amp; Hollywood</title>
+    <desc>From Bloomberg Screentime, Hollywood leaders examine how AI is reshaping the business of entertainment, from creative work and jobs to economics and ownership.</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410308" start="20270101150000 +0000" stop="20270101153000 +0000">
+    <title lang="zh">Bloomberg Tech: Decoding The Future</title>
+    <desc>The content, capital and connectivity powering Tech's most groundbreaking ideas, from industrial robots and consumer electronics to the race to reach artificial general intelligence.</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410308" start="20270101153000 +0000" stop="20270101160000 +0000">
+    <title lang="zh">The Best Of 2026 Bloomberg New Economy Forum</title>
+    <desc>A recap of the 2026 Bloomberg New Economy Forum, held in New Delhi in October 2026, featuring interviews with global leaders in business and government. Hosted by Erik Schatzker.</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410308" start="20270101160000 +0000" stop="20270101163000 +0000">
+    <title lang="zh">How Larry Ellison Built His Empire</title>
+    <desc>Expanding from database software into AI and media, Larry Ellison is placing his biggest bets yet. Bloomberg Originals explores what drives the 82-year-old tech billionaire.</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410308" start="20270101163000 +0000" stop="20270101170000 +0000">
+    <title lang="zh">Bloomberg Chief Future Officer 第6季第5集 </title>
+    <desc>Nasdaq CFO Sarah Youngwood is guiding the transformation of the 55 year-old stock exchange into a diversified financial technology company that aims to be 'the trusted fabric of finance.'</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410308" start="20270101170000 +0000" stop="20270101180000 +0000">
+    <title lang="zh">Bloomberg Investigates 第6季第4集 </title>
+    <desc>A year following a group of lawyers as they sue the Department of Homeland Security and scramble to help free those arrested under Donald Trump's immigration policies.</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410308" start="20270101180000 +0000" stop="20270101183000 +0000">
+    <title lang="zh">Bloomberg Primer 第2季第1集 </title>
+    <desc>Chinese companies dominate the EV battery supply chain and are expanding rapidly outside their home market. Meanwhile, competitors are looking to new chemistries to leapfrog the leading tech.</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410308" start="20270101183000 +0000" stop="20270101190000 +0000">
+    <title lang="zh">Bloomberg Primer 第2季第2集 </title>
+    <desc>Humanoid robots that use AI are going mainstream, but they're far from proven. With billions of dollars invested, can they deliver real-world value or will they fall short of the hype?</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410308" start="20270101190000 +0000" stop="20270101193000 +0000">
+    <title lang="zh">How Larry Ellison Built His Empire</title>
+    <desc>Expanding from database software into AI and media, Larry Ellison is placing his biggest bets yet. Bloomberg Originals explores what drives the 82-year-old tech billionaire.</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410308" start="20270101193000 +0000" stop="20270101200000 +0000">
+    <title lang="zh">Bloomberg Tech: Decoding The Future</title>
+    <desc>The content, capital and connectivity powering Tech's most groundbreaking ideas, from industrial robots and consumer electronics to the race to reach artificial general intelligence.</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410308" start="20270101200000 +0000" stop="20270101210000 +0000">
+    <title lang="zh">The Circuit 第5季第1集 </title>
+    <desc>Sitting Down With the Newsoms. Emily meets California's First Couple, Gavin and Jennifer Siebel Newsom. The governor is widely considered the frontrunner for the next Democratic nomination.</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410308" start="20270101210000 +0000" stop="20270101220000 +0000">
+    <title lang="zh">Bloomberg Primer</title>
+    <desc>This six-part, planet-spanning series offers a comprehensive look at the 'impossible' industries vying to shape our future.</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410308" start="20270101220000 +0000" stop="20270101230000 +0000">
+    <title lang="zh">Bloomberg Primer</title>
+    <desc>This six-part, planet-spanning series offers a comprehensive look at the 'impossible' industries vying to shape our future.</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410308" start="20270101230000 +0000" stop="20270102000000 +0000">
+    <title lang="zh">Bloomberg Wall Street Week</title>
+    <desc>A weekly program telling the stories of capitalism from around the world, hosted by David Westin in New York.</desc>
+    <date>2027-01-01</date>
+  </programme>
+  <programme channel="410308" start="20270102000000 +0000" stop="20270103000000 +0000">
+    <title lang="zh">The Circuit 第6季第1集 </title>
+    <desc>A fast-paced, dynamic series that lives at the intersection of culture, tech, entertainment, and business. Hosted by high-profile journalist Emily Chang.</desc>
+    <date>2027-01-02</date>
+  </programme>
+<!-- generated at 2026-12-31 05:00:35 UTC -->
 </tv>
